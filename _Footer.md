@@ -1,4 +1,4 @@
-One-Meal-Bot
+**One-Meal-Bot**
 기능
 한국어로 음식 입력
 
