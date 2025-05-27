@@ -13,10 +13,10 @@ Streamlit으로 구현되었으며, 두 가지 모드가 존재합니다:
 ## 주요 기능 요약
 
 기능 / 설명
-키워드 검색 / 재료명나 키워드명 입력 시 입력값과 유사한 값으로 필터링하여 표시 
+키워드 검색 / 재료명이나 키워드명 입력 시 입력값과 유사한 값으로 필터링하여 표시 
 세부사항 필터 / 에너지, 단백질, 지방, 당류, 칼슘, 콜레스테롤 기준으로 유사도 기반 추천 
 자동맞춤형 모드 / 사용자 입력 정보로 하루 권장 칼로리 계산 후 끼니별 칼로리 계산 후 자동 분배해서 추천 
-버튼 상호관계 / '세부사항'과 '자동맞춤형' 기능 동시에 사용 못하고 세부사항 버튼 누를시 세부사항 입력창만 자동맞춤형도 유사
+버튼 상호관계 / '세부사항'과 '자동맞춤형' 기능 동시에 사용 못하고 세부사항 버튼 누를 시 세부사항 입력창만 자동맞춤형도 유사
 
 
 ## 자동맞춤형 계산 방식
@@ -46,8 +46,6 @@ Streamlit으로 구현되었으며, 두 가지 모드가 존재합니다:
 - [Streamlit](https://github.com/streamlit/streamlit) (Apache License 2.0)
 - [Pandas](https://github.com/pandas-dev/pandas) (BSD 3-Clause)
 - [NumPy](https://github.com/numpy/numpy) (BSD 3-Clause)
-- [Scikit-learn](https://github.com/scikit-learn/scikit-learn) (BSD 3-Clause)
-- [sklearn-pandas](https://github.com/scikit-learn-contrib/sklearn-pandas) (MIT License)
 
 > 참고: 식품 영양소 데이터는 [공공데이터포털](https://www.data.go.kr)에서 제공하는  
 > **전국 통합 식품영양성분정보 표준 데이터셋**을 기반으로 하였습니다.  
